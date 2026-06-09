@@ -1,0 +1,615 @@
+/* 
+  Home Page styling configuration
+  Luxury Wellness & Holistic Energy Balancing
+*/
+
+/* Hero Slider Styles */
+.hero-carousel {
+  position: relative;
+  height: clamp(450px, 75vh, 680px);
+  width: 100%;
+  overflow: hidden;
+  background-color: #0b1a13;
+}
+
+.hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  background-size: cover;
+  background-position: center;
+  transition: opacity 1.2s ease-in-out, visibility 1.2s ease-in-out;
+  display: flex;
+  align-items: center;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(11, 26, 19, 0.9) 20%, rgba(11, 26, 19, 0.4) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  color: var(--holistica-bg-beige);
+  padding: 1.5rem;
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #fff;
+  margin-bottom: 1.2rem;
+  font-family: var(--font-display);
+}
+
+.hero-subtitle {
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+  color: var(--holistica-light-green);
+  opacity: 0.95;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+/* Dots */
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 10px;
+}
+
+.slider-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s;
+}
+
+.slider-dot.active {
+  background-color: #52B788;
+  transform: scale(1.3);
+}
+
+/* Premium Medical Cards Grid */
+.premium-card {
+  background: var(--holistica-soft-white);
+  border: 1px solid rgba(45, 106, 79, 0.05);
+  border-radius: 16px;
+  padding: 2rem;
+  height: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.premium-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(45, 106, 79, 0.08);
+  border-color: rgba(45, 106, 79, 0.15);
+}
+
+.card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: rgba(40, 145, 108, 0.08);
+  color: var(--holistica-medium-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+  color: var(--holistica-dark-green);
+}
+
+/* Testimonial slider styles */
+.test-slider-wrapper {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: #FAF8F5;
+  border-radius: 20px;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.01), 0 4px 20px rgba(0,0,0,0.02);
+  border: 1px solid rgba(45,106,79,0.05);
+  overflow: hidden;
+}
+
+.test-review {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--holistica-dark-green);
+}
+
+.test-author {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--holistica-dark-green);
+  font-size: 1.05rem;
+}
+
+.test-role {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--holistica-success-green);
+  font-weight: 700;
+}
+
+.quote-symbol {
+  color: rgba(45, 106, 79, 0.12);
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1rem;
+}
+
+/* Chakra Interactive System */
+.chakra-interactive-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+@media (min-width: 992px) {
+  .chakra-interactive-layout {
+    grid-template-columns: 320px 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+}
+
+.chakra-conduit-column {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2.5rem 1rem;
+  background: radial-gradient(circle at center, #1b3528 0%, #06120b 100%);
+  border-radius: 20px;
+  border: 1px solid rgba(82, 183, 136, 0.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.chakra-conduit-column::before {
+  content: "";
+  position: absolute;
+  top: 40px;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  background: linear-gradient(to bottom, #A855F7, #6366F1, #06B6D4, #22C55E, #EAB308, #F97316, #EF4444);
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.chakra-conduit-node {
+  position: relative;
+  z-index: 2;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 3px solid #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  font-weight: bold;
+}
+
+.chakra-conduit-node.active {
+  transform: scale(1.22);
+  border-color: #ffffff;
+  box-shadow: var(--active-shadow, 0 0 25px currentColor);
+}
+
+.chakra-overlay-glowing-wave {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chakra-conduit-node.active .chakra-overlay-glowing-wave {
+  animation: pulseGlowingWave 2s infinite linear;
+}
+
+@keyframes pulseGlowingWave {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+.chakra-details-lens {
+  background: linear-gradient(135deg, #FCFCFA 0%, #F5F1EB 100%);
+  border: 1px solid rgba(45, 106, 79, 0.08);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(45, 106, 79, 0.03);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Premium Doctor Grid Cards */
+.doctor-profile-premium-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.015);
+  border: 1px solid rgba(45, 106, 79, 0.04);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor-profile-premium-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(45, 106, 79, 0.08);
+  border-color: rgba(45, 106, 79, 0.15);
+}
+
+.doctor-avatar-wrapper {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+  background-color: #f7f9f7;
+}
+
+.doctor-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.doctor-profile-premium-card:hover .doctor-card-img {
+  transform: scale(1.06);
+}
+
+.doctor-experience-tag {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background-color: rgba(27, 67, 50, 0.95);
+  color: #fff;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 100px;
+  backdrop-filter: blur(4px);
+}
+
+/* Luxury Heuristic Process Line */
+.process-stepper-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+@media (min-width: 768px) {
+  .process-stepper-row {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
+
+.process-step-premium {
+  background: #ffffff;
+  border: 1px solid rgba(45,106,79,0.04);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  position: relative;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.01);
+  height: 100%;
+}
+
+.process-step-premium:hover {
+  transform: translateY(-5px);
+  border-color: var(--holistica-medium-green);
+  box-shadow: 0 10px 25px rgba(45,106,79,0.05);
+}
+
+.process-number-badge {
+  font-family: var(--font-mono);
+  font-size: 3rem;
+  font-weight: 800;
+  color: rgba(82, 183, 136, 0.12);
+  line-height: 1;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+/* Luxury Card Upgraded CTA Background */
+.luxury-overlay-forest {
+  background-image: linear-gradient(135deg, rgba(11, 26, 19, 0.95) 0%, rgba(27, 67, 50, 0.85) 100%), 
+                    url("/images/photo-1447752875215-b2761acb3c5d.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  border-radius: 28px;
+  padding: 4.5rem 2rem;
+  box-shadow: 0 20px 45px rgba(11, 26, 19, 0.25);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.luxury-gold-shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 10% 10%, rgba(216, 243, 220, 0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Service premium picture layouts */
+.featured-service-img-header {
+  position: relative;
+  height: 190px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.featured-service-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.premium-card:hover .featured-service-img {
+  transform: scale(1.05);
+}
+
+.premium-card-body {
+  padding: 1.5rem;
+}
+
+.wellness-process-connector {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .wellness-process-connector {
+    display: block;
+    position: absolute;
+    top: 50%;
+    right: -15px;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 2px;
+    background-color: var(--holistica-light-green);
+    z-index: 10;
+  }
+}
+
+/* Reflexology and Custom Healing Interactive Map Styles */
+.reflexology-tabs-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background-color: #f1f5f3;
+  padding: 10px;
+  border-radius: 100px;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  border: 1px solid rgba(45, 106, 79, 0.08);
+}
+
+@media (max-width: 576px) {
+  .reflexology-tabs-container {
+    border-radius: 20px;
+    padding: 8px;
+    gap: 8px;
+  }
+}
+
+.reflexology-tab-btn {
+  padding: 10px 24px;
+  border: none;
+  background-color: transparent;
+  color: #555e59;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 100px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.reflexology-tab-btn:hover {
+  color: #2D6A4F;
+  background-color: rgba(45, 106, 79, 0.04);
+}
+
+.reflexology-tab-btn.active {
+  background-color: #2D6A4F;
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(45, 106, 79, 0.22);
+}
+
+.reflex-map-board {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1 / 1.1;
+  background: radial-gradient(circle at center, #1b3528 0%, #06120b 100%);
+  border-radius: 24px;
+  border: 1px solid rgba(82, 183, 136, 0.18);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.vector-anatomical-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.28;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  pointer-events: none;
+}
+
+.reflex-grid-nodes-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.reflex-pulse-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background-color: #2D6A4F;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.72rem;
+  box-shadow: 0 0 15px currentColor;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.reflex-pulse-node:hover {
+  transform: translate(-50%, -50%) scale(1.18);
+}
+
+.reflex-pulse-node.active {
+  transform: translate(-50%, -50%) scale(1.28);
+  background-color: #ffffff;
+  color: #2D6A4F;
+  border-color: #2D6A4F;
+}
+
+.reflex-node-glow-ring {
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  right: -6px;
+  bottom: -6px;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  opacity: 0.8;
+  animation: reflexPulseWave 2s infinite linear;
+  pointer-events: none;
+}
+
+@keyframes reflexPulseWave {
+  0% { transform: scale(1); opacity: 0.9; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+.reflex-clinical-prescription {
+  background: linear-gradient(145deg, #fcfcf9 0%, #f4f0e6 100%);
+  border: 1px solid rgba(45, 106, 79, 0.08);
+  border-radius: 20px;
+  padding: 2.2rem;
+  box-shadow: 0 10px 30px rgba(45, 106, 79, 0.02);
+  height: 100%;
+}
+
+.disease-remedy-badge {
+  background-color: #ffffff;
+  color: #2D6A4F;
+  border: 1px solid rgba(45, 106, 79, 0.12);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Acupressure Points Visual Card Styles */
+.acupressure-visual-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  background-color: #ffffff;
+}
+
+.acupressure-visual-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(45, 106, 79, 0.08) !important;
+}
+
+.acupressure-visual-card:hover img {
+  transform: scale(1.08);
+}
+
+.animate-fade-in {
+  animation: visualFadeIn 0.5s ease-out forwards;
+}
+
+@keyframes visualFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

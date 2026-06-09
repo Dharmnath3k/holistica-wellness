@@ -1,0 +1,6 @@
+{
+  "name": "Holistica Wellness Center",
+  "description": "Premium multilingual website for Holistica Wellness Center offering Acupressure, Reiki, Auricular, and Marma Therapy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

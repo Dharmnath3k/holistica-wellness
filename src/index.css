@@ -1,0 +1,225 @@
+/* 
+  HOLISTICA Wellness Center Core Stylesheet
+  Premium Natural Green & Earthy Beige Healing Theme
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+  --holistica-dark-green: #1B4332;
+  --holistica-medium-green: #2D6A4F;
+  --holistica-success-green: #40916C;
+  --holistica-light-green: #D8F3DC;
+  --holistica-bg-beige: #FAF8F5;
+  --holistica-soft-white: #FCFCFA;
+  --holistica-warm-gray: #4A554F;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--holistica-bg-beige);
+  color: var(--holistica-warm-gray);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--holistica-dark-green);
+}
+
+p {
+  line-height: 1.8;
+}
+
+/* Custom UI Global Classes */
+.section-tag {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--holistica-medium-green);
+  background-color: rgba(45, 106, 79, 0.08);
+  padding: 0.4rem 1.1rem;
+  border-radius: 100px;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.max-w-xl { max-width: 576px; }
+.max-w-2xl { max-width: 720px; }
+.max-w-lg { max-width: 480px; }
+.xsmall { font-size: 0.75rem; }
+.shadow-sm-soft {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+.shadow-lg-soft {
+  box-shadow: 0 10px 40px rgba(45, 106, 79, 0.06);
+}
+
+/* Transitions */
+.transition-all {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Buttons */
+.btn-premium-green {
+  background-color: var(--holistica-medium-green);
+  color: var(--holistica-soft-white);
+  border: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 2rem;
+  border-radius: 100px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(45, 106, 79, 0.2);
+}
+
+.btn-premium-green:hover {
+  background-color: var(--holistica-dark-green);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(45, 106, 79, 0.3);
+  color: #fff;
+}
+
+.btn-premium-outline {
+  border: 2px solid var(--holistica-soft-white);
+  background: transparent;
+  color: var(--holistica-soft-white);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 2rem;
+  border-radius: 100px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.btn-premium-outline:hover {
+  background-color: var(--holistica-soft-white);
+  color: var(--holistica-medium-green);
+  transform: translateY(-2px);
+}
+
+/* Page Section Spacing */
+.section-padding {
+  padding: 5rem 0;
+}
+
+/* Premium Page Hero Header with Nature Backdrop */
+.premium-hero-header {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  padding: 6.5rem 0;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.premium-hero-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* A beautiful multi-stop deep forest green and dark-emerald radial/linear overlay */
+  background: linear-gradient(135deg, rgba(16, 44, 32, 0.94) 0%, rgba(27, 67, 50, 0.88) 50%, rgba(45, 106, 79, 0.72) 100%);
+  z-index: 1;
+}
+
+.premium-hero-header > .container-lg {
+  position: relative;
+  z-index: 2;
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.premium-hero-subtitle {
+  font-family: var(--font-sans);
+  color: var(--holistica-light-green) !important;
+  letter-spacing: 0.16em;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.premium-hero-title {
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #ffffff !important;
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.premium-hero-description {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.95) !important;
+  font-weight: 400;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0 auto;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Premium Card hover classes */
+.home-hover-pill {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.home-hover-pill:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(45, 106, 79, 0.08) !important;
+  border-color: rgba(45, 106, 79, 0.15) !important;
+}
+
+/* Footer White hover styling */
+.hover-white-text:hover {
+  color: #fff !important;
+}
+
+/* Keyframe Animations */
+@keyframes pulseWave {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4); }
+  70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

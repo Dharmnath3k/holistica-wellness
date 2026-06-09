@@ -1,0 +1,98 @@
+/* 
+  Services Page specific styles
+  Dynamic Grid Cards & Category Filters
+*/
+
+.service-filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-pill {
+  border: 1px solid rgba(45, 106, 79, 0.1);
+  background-color: var(--holistica-soft-white);
+  color: var(--holistica-warm-gray);
+  padding: 0.55rem 1.4rem;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.filter-pill:hover {
+  border-color: var(--holistica-medium-green);
+  color: var(--holistica-medium-green);
+}
+
+.filter-pill.active {
+  background-color: var(--holistica-medium-green);
+  color: #fff;
+  border-color: var(--holistica-medium-green);
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.2);
+}
+
+/* Service Card Layouts */
+.service-img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(45, 106, 79, 0.03);
+}
+
+.service-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.border-light:hover .service-card-img {
+  transform: scale(1.04);
+}
+
+.service-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background-color: rgba(27, 67, 50, 0.9);
+  color: #fff;
+  padding: 0.35rem 0.85rem;
+  border-radius: 100px;
+  text-transform: uppercase;
+}
+
+.service-card-body {
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: calc(100% - 220px);
+}
+
+.benefit-bullet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.text-truncate-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.home-hover-pill {
+  transition: all 0.3s;
+}
+.home-hover-pill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+}
